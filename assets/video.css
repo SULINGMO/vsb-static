@@ -59,3 +59,22 @@
 .vsb-video-embed .vsb-video-frame {
   border-radius: 30px;
 }
+
+/* Bridging Causes embed on the Volunteer page ("Find Something to Join") */
+.vsb-bc-embed {
+  width: 100%;
+}
+.vsb-bc-embed iframe {
+  display: block;
+  width: 100%;
+  height: 80vh;
+  min-height: 600px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 24px;
+  background: #fff;
+}
+.vsb-bc-open {
+  display: inline-block;
+  margin-top: 12px;
+  font-weight: 600;
+}
