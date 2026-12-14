@@ -1,0 +1,61 @@
+/* Video popup overlay (assets/video-popup.js) */
+.vsb-video-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(10, 20, 35, 0.82);
+}
+.vsb-video-box {
+  position: relative;
+  width: min(960px, 100%);
+}
+.vsb-video-close {
+  position: absolute;
+  top: -44px;
+  right: 0;
+  width: 40px;
+  height: 40px;
+  border: 0 !important;
+  border-radius: 50% !important;
+  background: rgba(255, 255, 255, 0.15) !important;
+  color: #fff !important;
+  font-size: 28px;
+  line-height: 40px;
+  cursor: pointer;
+  padding: 0 !important;
+}
+.vsb-video-close:hover,
+.vsb-video-close:focus,
+.vsb-video-close:focus-visible {
+  background: rgba(255, 255, 255, 0.3) !important;
+  color: #fff !important;
+}
+
+/* Shared 16:9 frame, used by the popup and the inline embed */
+.vsb-video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #000;
+}
+.vsb-video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Inline embed on Our Story */
+.vsb-video-embed {
+  width: 100%;
+}
+.vsb-video-embed .vsb-video-frame {
+  border-radius: 30px;
+}
