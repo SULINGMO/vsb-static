@@ -1,0 +1,51 @@
+/*
+ * Mobile/tablet hamburger menu: show every sub-page at once, with the parent
+ * items ("About Us", "Get Involved") as plain section headings.
+ * Only targets the hamburger dropdown container, so the desktop menu is unchanged.
+ */
+nav.elementor-nav-menu--dropdown.elementor-nav-menu__container {
+  overflow-y: auto;
+}
+.elementor-menu-toggle.elementor-active + nav.elementor-nav-menu--dropdown.elementor-nav-menu__container {
+  max-height: calc(100vh - 80px) !important;
+}
+
+/* Parent items become headings */
+nav.elementor-nav-menu--dropdown.elementor-nav-menu__container .menu-item-has-children > a {
+  pointer-events: none;
+  cursor: default;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  opacity: 0.55;
+  padding-top: 18px !important;
+  padding-bottom: 6px !important;
+  background: transparent !important;
+}
+nav.elementor-nav-menu--dropdown.elementor-nav-menu__container .menu-item-has-children > a .sub-arrow {
+  display: none !important;
+}
+
+/* Sub-menus always open, laid out inline under their heading */
+nav.elementor-nav-menu--dropdown.elementor-nav-menu__container .sub-menu {
+  display: block !important;
+  position: static !important;
+  width: auto !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  max-height: none !important;
+  transform: none !important;
+  box-shadow: none !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+/* Divider between the last section and the standalone links that follow it */
+nav.elementor-nav-menu--dropdown.elementor-nav-menu__container .elementor-nav-menu > .menu-item-has-children + li:not(.menu-item-has-children) {
+  margin-top: 10px;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  padding-top: 6px;
+}
+nav.elementor-nav-menu--dropdown.elementor-nav-menu__container .sub-menu a.elementor-sub-item {
+  border-left: 0 !important;
+}
