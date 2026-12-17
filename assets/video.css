@@ -78,3 +78,40 @@
   margin-top: 12px;
   font-weight: 600;
 }
+
+/* Our Programmes: the five Core Virtues on every programme card */
+.vsb-virtues {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 4px;
+}
+.vsb-virtues li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+}
+.vsb-virtues img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+.vsb-virtues span {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  color: #3e4a52;
+  line-height: 1.2;
+  text-align: center;
+  white-space: nowrap;
+}
+@media (max-width: 420px) {
+  .vsb-virtues span {
+    font-size: 10px;
+  }
+}
